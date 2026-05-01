@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "784084354855",
+    "project_id": "dsm---firebase---unmsm",
+    "storage_bucket": "dsm---firebase---unmsm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784084354855:android:7217b47a7b4d6c0571cb02",
+        "android_client_info": {
+          "package_name": "com.example.firebase_dsm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAiLMOQWxYIAHxfE1Ay1n9c0Vp4P6cHQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
